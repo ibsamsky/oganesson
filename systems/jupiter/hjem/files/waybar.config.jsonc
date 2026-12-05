@@ -1,0 +1,135 @@
+// Icons are wrapped in <span rise='1.125pt'> to line them up with the text.
+// 1.125pt = 1.5px (1px = 0.75pt at 96 dpi)
+[
+  {
+    "name": "top",
+    "layer": "top",
+    "position": "top",
+    "height": 32,
+    "spacing": 8,
+
+    "modules-left": ["custom/logo", "niri/workspaces", "niri/window"],
+    "modules-right": ["memory", "cpu", "clock"],
+
+    "custom/logo": {
+      "format": "",
+      "tooltip": false
+    },
+
+    "niri/workspaces": {
+      "format": "{value}"
+    },
+
+    "niri/window": {
+      "format": "{title}",
+      "max-length": 80,
+      "separate-outputs": true
+    },
+
+    "memory": {
+      "interval": 2,
+      "format": "<span foreground='#F0C674' rise='1.125pt'>󰘚</span> {used:0.1f}G ({percentage}%)"
+    },
+
+    "cpu": {
+      "interval": 2,
+      "format": "<span foreground='#F0C674' rise='1.125pt'>󰍛</span> {usage}%"
+    },
+
+    "clock": {
+      "interval": 15,
+      "format": "<span foreground='#F0C674' rise='1.125pt'>󰃰</span> {:%I:%M%p}",
+      "format-alt": "<span foreground='#F0C674' rise='1.125pt'>󰃰</span> {:%a %D}",
+      "tooltip-format": "{:%A, %d %B %Y}"
+    }
+  },
+
+  {
+    "name": "bottom",
+    "layer": "top",
+    "position": "bottom",
+    "height": 32,
+    "spacing": 8,
+
+    "modules-left": ["tray"],
+    "modules-right": [
+      "custom/updates",
+      "network#wlan",
+      "network#eth",
+      "bluetooth",
+      "pulseaudio",
+      "battery"
+    ],
+
+    "tray": {
+      "spacing": 6,
+      "icon-size": 16
+    },
+
+    "custom/updates": {
+      "exec": "~/.config/waybar/scripts/updates-pacman-aurhelper.sh",
+      "interval": 900,
+      "format": "<span foreground='#F0C674' rise='1.125pt'>󰏖</span> {}",
+      "hide-empty-text": true,
+      "tooltip": false
+    },
+
+    "network#wlan": {
+      "interface": "wlp0s20f3",
+      "interval": 5,
+      "format-wifi": "<span foreground='#F0C674' rise='1.125pt'>󰖩</span> {ifname} {essid} {ipaddr}",
+      "format-ethernet": "<span foreground='#F0C674' rise='1.125pt'>󰖩</span> {ifname} {ipaddr}",
+      "format-linked": "<span foreground='#F0C674' rise='1.125pt'>󰖩</span> {ifname} (no ip)",
+      "format-disconnected": "<span foreground='#A54242' rise='1.125pt'>󰖪</span> {ifname} disconnected",
+      "tooltip-format-wifi": "{essid} ({signalStrength}%)\n{frequency} GHz"
+    },
+
+    "network#eth": {
+      "interface": "en*",
+      "interval": 5,
+      "format-ethernet": "<span foreground='#F0C674' rise='1.125pt'>󰈀</span> {ifname} {ipaddr}",
+      "format-linked": "<span foreground='#F0C674' rise='1.125pt'>󰈀</span> {ifname} (no ip)",
+      "format-disconnected": "",
+      "format-disabled": ""
+    },
+
+    "bluetooth": {
+      "format": "<span rise='1.125pt'>󰂯</span>",
+      "format-disabled": "<span rise='1.125pt'>󰂲</span>",
+      "format-off": "<span rise='1.125pt'>󰂲</span>",
+      "format-connected": "<span rise='1.125pt'>󰂱</span> {device_alias}",
+      "format-connected-battery": "<span rise='1.125pt'>󰂱</span> {device_alias} {device_battery_percentage}%",
+      "tooltip-format-connected": "{device_enumerate}",
+      "tooltip-format-enumerate-connected": "{device_alias}",
+      "tooltip-format-enumerate-connected-battery": "{device_alias} {device_battery_percentage}%",
+      "on-click": "~/.config/waybar/scripts/bluetooth-toggle.sh"
+    },
+
+    "pulseaudio": {
+      "format": "<span foreground='#F0C674' rise='1.125pt'>{icon}</span> {volume}%",
+      "format-muted": "<span rise='1.125pt'>󰝟</span> {volume}%",
+      "format-icons": {
+        "default": ["󰕿", "󰖀", "󰕾"]
+      },
+      "on-click": "pavucontrol"
+    },
+
+    "battery": {
+      "bat": "BAT0",
+      "adapter": "AC",
+      "interval": 3,
+      "states": { "low": 5 },
+      "format": "<span foreground='#F0C674' rise='1.125pt'>{icon}</span> {capacity}% ({time})",
+      "format-charging": "<span foreground='#8ABEB7' rise='1.125pt'>󰂄</span> {capacity}% ({time})",
+      // "Not charging" / charge threshold reached while plugged in
+      "format-plugged": "<span foreground='#F0C674' rise='1.125pt'>{icon}</span> {capacity}% (00:00)",
+      "format-full": "<span foreground='#F0C674' rise='1.125pt'>󰁹</span> {capacity}%",
+      "format-low": "<span foreground='#A54242' rise='1.125pt'>󰂃</span> {capacity}% ({time})",
+      "format-time": "{H}:{M:02}",
+      "format-icons": [
+        "󰂃", "󰁺", "󰁻", "󰁼", "󰁽", "󰁾",
+        "󰁿", "󰂀", "󰂁", "󰂂", "󰁹"
+      ]
+    }
+  }
+]

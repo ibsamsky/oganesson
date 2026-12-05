@@ -40,7 +40,6 @@
     ];
   };
 
-  # enable zram swap and systemd-oomd
   zramSwap.enable = true;
   systemd.oomd = {
     enable = true;
@@ -71,23 +70,9 @@
   # allow unfree packages as needed
   nixpkgs.config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) [ ];
 
-  programs = {
-    firefox = {
-      enable = true;
-      # don't pull in speechd
-      wrapperConfig.speechSynthesisSupport = false;
-    };
-
-    vim = {
-      enable = true;
-      defaultEditor = true;
-    };
-
-    vscode = {
-      enable = true;
-      package = pkgs.vscodium;
-      extensions = with pkgs.vscode-extensions; [ jnoortheen.nix-ide ];
-    };
+  programs.vim = {
+    enable = true;
+    defaultEditor = true;
   };
 
   # display manager
@@ -96,9 +81,12 @@
 
     useTextGreeter = true;
     settings = {
-      default_session.command = "${lib.getExe pkgs.tuigreet} -t -r --remember-user-session --asterisks -g 'Welcome to NixOS!' -c $SHELL";
+      default_session.command = "${lib.getExe pkgs.tuigreet} -t --time-format '%a, %d %b %Y - %I:%M:%S%P' -r --remember-user-session --asterisks -g 'Welcome to NixOS!' -c $SHELL";
     };
   };
+
+  # location
+  services.geoclue2.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
@@ -118,7 +106,6 @@
     packages = [ ];
   };
 
-  # Enable the OpenSSH daemon.
   services.openssh.enable = true;
 
   services.pipewire = {
@@ -133,9 +120,15 @@
 
   services.power-profiles-daemon.enable = true;
 
+  # charge thresholds (not supported by PPD)
+  systemd.tmpfiles.rules = [
+    "w /sys/class/power_supply/BAT0/charge_control_start_threshold - - - - 75"
+    "w /sys/class/power_supply/BAT0/charge_control_end_threshold - - - - 80"
+  ];
+
   services.fwupd.enable = true;
 
-  wrappers = lib.genAttrs [ "git" "hyfetch" ] (lib.const { enable = true; });
+  wrappers = lib.genAttrs [ "fuzzel" "git" "hyfetch" ] (lib.const { enable = true; });
 
   environment.systemPackages = with pkgs; [
     bat
@@ -148,6 +141,7 @@
     nh
     nix-direnv
     ripgrep
+    rustup
     vpl-gpu-rt
     zoxide
   ];

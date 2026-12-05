@@ -22,7 +22,8 @@
         fonts = {
           enableDefaultPackages = true;
           packages = with pkgs; [
-            nerd-fonts.iosevka
+            iosevka
+            nerd-fonts.symbols-only
             noto-fonts
             noto-fonts-cjk-sans
             noto-fonts-color-emoji

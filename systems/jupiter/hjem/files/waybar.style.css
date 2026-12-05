@@ -1,0 +1,103 @@
+@define-color background rgba(40, 42, 46, 0.88);
+@define-color background-alt rgba(55, 59, 65, 0.88);
+@define-color foreground #C5C8C6;
+@define-color primary #F0C674;
+@define-color secondary #8ABEB7;
+@define-color alert #A54242;
+@define-color disabled #707880;
+
+* {
+  font-family: "Iosevka Extended", "Symbols Nerd Font Mono";
+  font-size: 16px;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+}
+
+window#waybar {
+  background: transparent;
+  color: @foreground;
+}
+
+/* round the edge that faces the desktop */
+window#waybar.top > box {
+  background: @background;
+  border-radius: 0 0 10px 10px;
+}
+
+window#waybar.bottom > box {
+  background: @background;
+  border-radius: 10px 10px 0 0;
+}
+
+window#waybar > box {
+  padding: 0 8px;
+}
+
+/* separator between modules */
+.modules-left > widget:not(:last-child),
+.modules-right > widget:not(:last-child) {
+  background-image: linear-gradient(@disabled, @disabled);
+  background-size: 2px 50%;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+/* the gap goes on the module itself: padding on the wrapper widget is ignored */
+.modules-left > widget:not(:last-child) > *,
+.modules-right > widget:not(:last-child) > * {
+  margin-right: 10px;
+}
+
+#custom-logo {
+  color: #aaaaff;
+}
+
+/* workspaces: active = alt background + primary underline, empty = disabled */
+/* every button reserves the same 2px top and bottom border (only the active one's
+   bottom is colored), so the number doesn't jump when the underline appears */
+#workspaces button {
+  padding: 0 8px;
+  min-width: 0;
+  border-top: 2px solid transparent;
+  border-bottom: 2px solid transparent;
+  color: @foreground;
+  background: transparent;
+  box-shadow: none;
+  text-shadow: none;
+}
+
+#workspaces button.empty {
+  color: @disabled;
+}
+
+#workspaces button.active,
+#workspaces button.focused {
+  color: @foreground;
+  background: @background-alt;
+  border-bottom: 2px solid @primary;
+}
+
+#workspaces button.urgent {
+  background: @alert;
+}
+
+#network.disconnected,
+#network.disabled {
+  color: @disabled;
+}
+
+#pulseaudio.muted {
+  color: @disabled;
+}
+
+#bluetooth.off,
+#bluetooth.disabled {
+  color: @disabled;
+}
+
+tooltip {
+  background: @background;
+  border: 1px solid @disabled;
+  border-radius: 6px;
+}

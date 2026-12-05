@@ -25,24 +25,17 @@
               extraArgs = [ "-f" ];
 
               mountpoint = "/";
-              mountOptions = [
-                "compress=zstd"
-                "compress-force=zstd"
-              ];
+              mountOptions = [ "compress=zstd" ];
 
               subvolumes = {
                 home = {
                   mountpoint = "/home";
-                  mountOptions = [
-                    "compress=zstd"
-                    "compress-force=zstd"
-                  ];
+                  mountOptions = [ "compress=zstd" ];
                 };
                 nix = {
                   mountpoint = "/nix";
                   mountOptions = [
                     "compress=zstd:5"
-                    "compress-force=zstd:5"
                     "noatime"
                   ];
                 };

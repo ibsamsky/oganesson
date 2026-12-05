@@ -33,40 +33,61 @@
     after = [ "graphical-session.target" ];
     serviceConfig = {
       Type = "simple";
-      ExecStart = "${lib.getExe pkgs.swayidle} -w timeout 300 '${lib.getExe pkgs.swaylock} -f' timeout 600 'niri msg action power-off-monitors' before-sleep '${lib.getExe pkgs.swaylock} -f'";
+      ExecStart =
+        let
+          swaylock = lib.getExe pkgs.swaylock;
+        in
+        "${lib.getExe pkgs.swayidle} -w timeout 300 '${swaylock} -f' timeout 900 'niri msg action power-off-monitors' lock '${swaylock} -f' before-sleep '${swaylock} -f'";
       Restart = "on-failure";
     };
   };
 
   # night light
-  systemd.user.services.wlsunset = {
+  systemd.user.services.gammastep = {
     description = "night light for wayland";
     wantedBy = [ "graphical-session.target" ];
     partOf = [ "graphical-session.target" ];
     after = [ "graphical-session.target" ];
     serviceConfig = {
       Type = "simple";
-      ExecStart = "${lib.getExe pkgs.wlsunset} -l 35.9 -L -79.0 -t 3000 -T 6500";
+      ExecStart = "${lib.getExe pkgs.gammastep} -t 3000:6500 -m wayland -l geoclue";
       Restart = "on-failure";
+    };
+  };
+
+  programs = {
+    firefox = {
+      enable = true;
+      # don't pull in speechd
+      wrapperConfig.speechSynthesisSupport = false;
+    };
+
+    nm-applet.enable = true;
+
+    vscode = {
+      enable = true;
+      package = pkgs.vscodium;
+      extensions = with pkgs.vscode-extensions; [
+        jnoortheen.nix-ide
+        mkhl.direnv
+        rust-lang.rust-analyzer
+        tamasfe.even-better-toml
+        usernamehw.errorlens
+      ];
     };
   };
 
   environment.systemPackages = with pkgs; [
     alacritty
     brightnessctl
-    fuzzel
+    gammastep
     ghostty
-    mako
-    networkmanagerapplet
+    mako # TODO: wrapper
     pavucontrol
     playerctl
     quickshell
-    swayidle
-    swaylock
-    tuigreet
     waybar
     wl-clipboard
-    wlsunset
     xwayland-satellite
   ];
 }
