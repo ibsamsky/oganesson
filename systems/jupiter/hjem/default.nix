@@ -6,7 +6,7 @@
     directory = "/home/cark";
 
     xdg.config.files = {
-      "niri/config.kdl".source = ./files/niri.config.kdl;
+      "niri/config.kdl".text = builtins.readFile ./files/niri.config.kdl;
       "waybar/config.jsonc".source = ./files/waybar.config.jsonc;
       "waybar/style.css".source = ./files/waybar.style.css;
     };

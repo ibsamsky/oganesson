@@ -59,6 +59,7 @@
     netbootxyz.enable = true;
   };
   boot.loader.efi.canTouchEfiVariables = true;
+  services.bootvine.enable = true;
 
   networking.hostName = "jupiter";
 
@@ -141,6 +142,7 @@
     nh
     nix-direnv
     ripgrep
+    rom
     rustup
     vpl-gpu-rt
     zoxide

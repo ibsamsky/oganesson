@@ -9,11 +9,11 @@
         horizontal-pad = 16;
         vertical-pad = 12;
         inner-pad = 2;
+        line-height = 20;
       };
 
       colors = {
         background = "282a3eee";
-
         text = "c5c8c6ff";
         prompt = "f0c674ff";
         placeholder = "707880ff";
