@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Ultra Violet";
+  palette = {
+    base00 = "242728";
+    base01 = "232628";
+    base02 = "626566";
+    base03 = "818484";
+    base04 = "A1A3A3";
+    base05 = "C1C2C2";
+    base06 = "E1E1E1";
+    base07 = "F9F9F4";
+    base08 = "FF0090";
+    base09 = "FFF727";
+    base0A = "7FEBFF";
+    base0B = "B5FF00";
+    base0C = "0EFFBB";
+    base0D = "47DFFB";
+    base0E = "D630FF";
+    base0F = "7F0048";
+    base10 = "414344";
+    base11 = "202122";
+    base12 = "FB57B4";
+    base13 = "EBDF86";
+    base14 = "DEFF8B";
+    base15 = "68FCD2";
+    base16 = "7FEBFF";
+    base17 = "E681FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

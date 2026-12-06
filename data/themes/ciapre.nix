@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Ciapre";
+  palette = {
+    base00 = "181C27";
+    base01 = "181818";
+    base02 = "555555";
+    base03 = "6B685F";
+    base04 = "817C69";
+    base05 = "978F73";
+    base06 = "ADA37E";
+    base07 = "F3F3F3";
+    base08 = "800009";
+    base09 = "CC8A3E";
+    base0A = "2F97C6";
+    base0B = "48513B";
+    base0C = "5B4F4A";
+    base0D = "566D8C";
+    base0E = "724C7C";
+    base0F = "400004";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "AB3834";
+    base13 = "DCDE7B";
+    base14 = "A6A65D";
+    base15 = "F3DAB1";
+    base16 = "2F97C6";
+    base17 = "D33060";
+  };
+  system = "base24";
+  variant = "dark";
+}

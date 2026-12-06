@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Vibrant Ink";
+  palette = {
+    base00 = "000000";
+    base01 = "878787";
+    base02 = "555555";
+    base03 = "7D7D7D";
+    base04 = "A5A5A5";
+    base05 = "CDCDCD";
+    base06 = "F5F5F5";
+    base07 = "E5E5E5";
+    base08 = "FF6600";
+    base09 = "FFCC00";
+    base0A = "0000FF";
+    base0B = "CCFF04";
+    base0C = "44B3CC";
+    base0D = "44B3CC";
+    base0E = "9933CC";
+    base0F = "7F3300";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF0000";
+    base13 = "FFFF00";
+    base14 = "00FF00";
+    base15 = "00FFFF";
+    base16 = "0000FF";
+    base17 = "FF00FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

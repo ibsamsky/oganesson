@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Ubuntu";
+  palette = {
+    base00 = "300A24";
+    base01 = "2E3436";
+    base02 = "555753";
+    base03 = "747772";
+    base04 = "949791";
+    base05 = "B3B7B0";
+    base06 = "D3D7CF";
+    base07 = "EEEEEC";
+    base08 = "CC0000";
+    base09 = "C4A000";
+    base0A = "729FCF";
+    base0B = "4E9A06";
+    base0C = "06989A";
+    base0D = "3465A4";
+    base0E = "75507B";
+    base0F = "660000";
+    base10 = "383A37";
+    base11 = "1C1D1B";
+    base12 = "EF2929";
+    base13 = "FCE94F";
+    base14 = "8AE234";
+    base15 = "34E2E2";
+    base16 = "729FCF";
+    base17 = "AD7FA8";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Firefox Dev";
+  palette = {
+    base00 = "0E1011";
+    base01 = "002731";
+    base02 = "001E26";
+    base03 = "374D53";
+    base04 = "6E7D81";
+    base05 = "A5ACAE";
+    base06 = "DCDCDC";
+    base07 = "E2E2E2";
+    base08 = "E63853";
+    base09 = "A57705";
+    base0A = "006FC0";
+    base0B = "5EB83C";
+    base0C = "4B73A2";
+    base0D = "359DDF";
+    base0E = "D75CFF";
+    base0F = "731C29";
+    base10 = "001419";
+    base11 = "000A0C";
+    base12 = "E1003F";
+    base13 = "CC9308";
+    base14 = "1D9000";
+    base15 = "005794";
+    base16 = "006FC0";
+    base17 = "A200DA";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Monokai Vivid";
+  palette = {
+    base00 = "121212";
+    base01 = "323232";
+    base02 = "424242";
+    base03 = "525252";
+    base04 = "C0C0C0";
+    base05 = "DFDFDF";
+    base06 = "F1F1F1";
+    base07 = "FFFFFF";
+    base08 = "FA2834";
+    base09 = "FEC50A";
+    base0A = "FEF20A";
+    base0B = "97E123";
+    base0C = "01B6ED";
+    base0D = "0442FE";
+    base0E = "F800F8";
+    base0F = "7D141A";
+    base10 = "565656";
+    base11 = "2B2B2B";
+    base12 = "F5669C";
+    base13 = "FEF26C";
+    base14 = "B0E05E";
+    base15 = "50CDFE";
+    base16 = "0442FE";
+    base17 = "F200F5";
+  };
+  system = "base24";
+  variant = "dark";
+}

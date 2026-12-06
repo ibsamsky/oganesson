@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Banana Blueberry";
+  palette = {
+    base00 = "191322";
+    base01 = "16141E";
+    base02 = "485161";
+    base03 = "727985";
+    base04 = "9CA1A9";
+    base05 = "C6C9CD";
+    base06 = "F1F1F1";
+    base07 = "FEFFFF";
+    base08 = "FF6A7E";
+    base09 = "E5C62F";
+    base0A = "91FFF3";
+    base0B = "00BC9B";
+    base0C = "55B6C1";
+    base0D = "22E8DF";
+    base0E = "DC3969";
+    base0F = "7F353F";
+    base10 = "303640";
+    base11 = "181B20";
+    base12 = "FD9EA1";
+    base13 = "F9E46A";
+    base14 = "97C378";
+    base15 = "BCF2FE";
+    base16 = "91FFF3";
+    base17 = "DA70D5";
+  };
+  system = "base24";
+  variant = "dark";
+}

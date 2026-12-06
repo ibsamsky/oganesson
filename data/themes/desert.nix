@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Desert";
+  palette = {
+    base00 = "333333";
+    base01 = "4D4D4D";
+    base02 = "555555";
+    base03 = "7D776C";
+    base04 = "A59984";
+    base05 = "CDBB9B";
+    base06 = "F5DEB3";
+    base07 = "FFFFFF";
+    base08 = "FF2B2B";
+    base09 = "F0E68C";
+    base0A = "87CEFF";
+    base0B = "98FB98";
+    base0C = "FFA0A0";
+    base0D = "CD853F";
+    base0E = "FFDEAD";
+    base0F = "7F1515";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF5555";
+    base13 = "FFFF55";
+    base14 = "55FF55";
+    base15 = "FFD700";
+    base16 = "87CEFF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

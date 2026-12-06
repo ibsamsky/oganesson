@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Purple Rain";
+  palette = {
+    base00 = "20084A";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "7F7F7F";
+    base04 = "A9AAAA";
+    base05 = "D3D4D4";
+    base06 = "FEFFFF";
+    base07 = "FEFFFF";
+    base08 = "FF260D";
+    base09 = "FFC400";
+    base0A = "00A5FF";
+    base0B = "9AE204";
+    base0C = "00DDEF";
+    base0D = "00A1F9";
+    base0E = "805BB5";
+    base0F = "7F1306";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF4250";
+    base13 = "FFD852";
+    base14 = "B8E36D";
+    base15 = "74FCF3";
+    base16 = "00A5FF";
+    base17 = "AB7AEF";
+  };
+  system = "base24";
+  variant = "dark";
+}

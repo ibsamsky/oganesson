@@ -1,6 +1,6 @@
 {
   author = "Tinted Theming (https://github.com/tinted-theming)";
-  name = "Github";
+  name = "Github Light";
   palette = {
     base00 = "EAEEF2";
     base01 = "D0D7DE";
@@ -18,7 +18,15 @@
     base0D = "218BFF";
     base0E = "A475F9";
     base0F = "4D2D00";
+    base10 = "1F2328";
+    base11 = "000000";
+    base12 = "FF8182";
+    base13 = "D4A72C";
+    base14 = "4AC26B";
+    base15 = "49BCB7";
+    base16 = "54AEFF";
+    base17 = "C297FF";
   };
-  system = "base16";
+  system = "base24";
   variant = "light";
 }

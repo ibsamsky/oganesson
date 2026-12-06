@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Mona Lisa";
+  palette = {
+    base00 = "110B0D";
+    base01 = "341A0D";
+    base02 = "874227";
+    base03 = "A26734";
+    base04 = "BE8C41";
+    base05 = "DAB14E";
+    base06 = "F6D75C";
+    base07 = "FFE597";
+    base08 = "9B281B";
+    base09 = "C26E27";
+    base0A = "9EB2B3";
+    base0B = "626132";
+    base0C = "588056";
+    base0D = "515B5C";
+    base0E = "9B1D29";
+    base0F = "4D140D";
+    base10 = "5A2C1A";
+    base11 = "2D160D";
+    base12 = "FF4230";
+    base13 = "FF9565";
+    base14 = "B3B163";
+    base15 = "89CC8E";
+    base16 = "9EB2B3";
+    base17 = "FF5B6A";
+  };
+  system = "base24";
+  variant = "dark";
+}

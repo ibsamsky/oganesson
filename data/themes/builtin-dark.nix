@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Builtin Dark";
+  palette = {
+    base00 = "000000";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "6E6E6E";
+    base04 = "888888";
+    base05 = "A1A1A1";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "BB0000";
+    base09 = "BBBB00";
+    base0A = "5555FF";
+    base0B = "00BB00";
+    base0C = "00BBBB";
+    base0D = "0000BB";
+    base0E = "BB00BB";
+    base0F = "5D0000";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF5555";
+    base13 = "FFFF55";
+    base14 = "55FF55";
+    base15 = "55FFFF";
+    base16 = "5555FF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

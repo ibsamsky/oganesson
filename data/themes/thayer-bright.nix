@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Thayer Bright";
+  palette = {
+    base00 = "1B1D1E";
+    base01 = "1B1D1E";
+    base02 = "505354";
+    base03 = "6F7170";
+    base04 = "8E8F8D";
+    base05 = "ADADA9";
+    base06 = "CCCCC6";
+    base07 = "F8F8F2";
+    base08 = "F92672";
+    base09 = "F3FD21";
+    base0A = "3F78FF";
+    base0B = "4DF740";
+    base0C = "37C8B4";
+    base0D = "2656D6";
+    base0E = "8C54FE";
+    base0F = "7C1339";
+    base10 = "353738";
+    base11 = "1A1B1C";
+    base12 = "FF5995";
+    base13 = "FEED6C";
+    base14 = "B6E354";
+    base15 = "23CED4";
+    base16 = "3F78FF";
+    base17 = "9E6FFE";
+  };
+  system = "base24";
+  variant = "dark";
+}

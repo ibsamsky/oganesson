@@ -1,0 +1,32 @@
+{
+  author = "Thomas Leon Highbaugh";
+  name = "Mission Brogue";
+  palette = {
+    base00 = "283139";
+    base01 = "3B4954";
+    base02 = "4D606F";
+    base03 = "60778A";
+    base04 = "788EA1";
+    base05 = "93A5B4";
+    base06 = "ABB9C4";
+    base07 = "E7EBEE";
+    base08 = "EFA9A9";
+    base09 = "F2DB78";
+    base0A = "E0B88A";
+    base0B = "8CD4B0";
+    base0C = "93DFEC";
+    base0D = "A2C5FD";
+    base0E = "CCB7DB";
+    base0F = "8E9ECB";
+    base10 = "3E3E3B";
+    base11 = "79797A";
+    base12 = "F6BFBF";
+    base13 = "FFF0B2";
+    base14 = "B5E090";
+    base15 = "B2F0FD";
+    base16 = "C3D9FD";
+    base17 = "E3C3E6";
+  };
+  system = "base24";
+  variant = "dark";
+}

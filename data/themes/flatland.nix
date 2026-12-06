@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Flatland";
+  palette = {
+    base00 = "1C1E20";
+    base01 = "1C1D19";
+    base02 = "1C1D19";
+    base03 = "545552";
+    base04 = "8D8E8B";
+    base05 = "C5C6C4";
+    base06 = "FEFFFE";
+    base07 = "FEFFFE";
+    base08 = "F18238";
+    base09 = "F3EF6D";
+    base0A = "61B8D0";
+    base0B = "9ED264";
+    base0C = "D53864";
+    base0D = "4F96BE";
+    base0E = "695ABB";
+    base0F = "78411C";
+    base10 = "121310";
+    base11 = "090908";
+    base12 = "D12A24";
+    base13 = "FF8948";
+    base14 = "A7D32C";
+    base15 = "D53864";
+    base16 = "61B8D0";
+    base17 = "695ABB";
+  };
+  system = "base24";
+  variant = "dark";
+}

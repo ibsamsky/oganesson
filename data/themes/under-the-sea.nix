@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Under The Sea";
+  palette = {
+    base00 = "001015";
+    base01 = "022026";
+    base02 = "374350";
+    base03 = "394751";
+    base04 = "3B4C52";
+    base05 = "3D5053";
+    base06 = "405554";
+    base07 = "58FAD6";
+    base08 = "B12F2C";
+    base09 = "58809C";
+    base0A = "61D4B9";
+    base0B = "00A940";
+    base0C = "5C7E19";
+    base0D = "449985";
+    base0E = "00599C";
+    base0F = "581716";
+    base10 = "242C35";
+    base11 = "12161A";
+    base12 = "FF4242";
+    base13 = "8DD3FD";
+    base14 = "2AEA5E";
+    base15 = "98CF28";
+    base16 = "61D4B9";
+    base17 = "1298FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

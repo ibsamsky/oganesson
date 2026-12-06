@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Slate";
+  palette = {
+    base00 = "212121";
+    base01 = "212121";
+    base02 = "FFFFFF";
+    base03 = "C0F1F8";
+    base04 = "81E2F0";
+    base05 = "42D3E8";
+    base06 = "02C4E0";
+    base07 = "E0E0E0";
+    base08 = "E1A7BF";
+    base09 = "C4C9BF";
+    base0A = "79AFD2";
+    base0B = "80D778";
+    base0C = "14AB9C";
+    base0D = "254A49";
+    base0E = "A380D3";
+    base0F = "70535F";
+    base10 = "AAAAAA";
+    base11 = "555555";
+    base12 = "FFCCD8";
+    base13 = "D0CBC9";
+    base14 = "BDFFA8";
+    base15 = "8BDEE0";
+    base16 = "79AFD2";
+    base17 = "C4A7D8";
+  };
+  system = "base24";
+  variant = "dark";
+}

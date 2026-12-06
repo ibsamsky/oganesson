@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Space Gray Eighties";
+  palette = {
+    base00 = "212121";
+    base01 = "15171C";
+    base02 = "555555";
+    base03 = "7B7A79";
+    base04 = "A1A09E";
+    base05 = "C7C6C2";
+    base06 = "EEECE7";
+    base07 = "FFFFFF";
+    base08 = "EC5F67";
+    base09 = "FDC253";
+    base0A = "4D83D0";
+    base0B = "80A763";
+    base0C = "57C2C0";
+    base0D = "5485C0";
+    base0E = "BF83C0";
+    base0F = "762F33";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF6973";
+    base13 = "FFD156";
+    base14 = "93D393";
+    base15 = "83E8E4";
+    base16 = "4D83D0";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Bluloco Light";
+  palette = {
+    base00 = "F7F7F7";
+    base01 = "CBCCD4";
+    base02 = "DDDEE8";
+    base03 = "A6A7AE";
+    base04 = "6F6F74";
+    base05 = "38383A";
+    base06 = "000000";
+    base07 = "1C1D21";
+    base08 = "C80D41";
+    base09 = "D44D16";
+    base0A = "1085D9";
+    base0B = "208839";
+    base0C = "1E4D7A";
+    base0D = "1D44DD";
+    base0E = "6D1BED";
+    base0F = "640620";
+    base10 = "93949A";
+    base11 = "494A4D";
+    base12 = "FB496D";
+    base13 = "B79326";
+    base14 = "34B253";
+    base15 = "5A7FAC";
+    base16 = "1085D9";
+    base17 = "C00CB2";
+  };
+  system = "base24";
+  variant = "light";
+}

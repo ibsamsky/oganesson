@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Paul Millr";
+  palette = {
+    base00 = "000000";
+    base01 = "2A2A2A";
+    base02 = "666666";
+    base03 = "7B7B7B";
+    base04 = "909090";
+    base05 = "A5A5A5";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "FF0000";
+    base09 = "E7BF00";
+    base0A = "709AED";
+    base0B = "79FF0F";
+    base0C = "66CCFF";
+    base0D = "386BD7";
+    base0E = "B349BE";
+    base0F = "7F0000";
+    base10 = "444444";
+    base11 = "222222";
+    base12 = "FF0080";
+    base13 = "F3D64E";
+    base14 = "66FF66";
+    base15 = "79DFF2";
+    base16 = "709AED";
+    base17 = "DB67E6";
+  };
+  system = "base24";
+  variant = "dark";
+}

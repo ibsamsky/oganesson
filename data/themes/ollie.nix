@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Ollie";
+  palette = {
+    base00 = "212024";
+    base01 = "000000";
+    base02 = "5A3625";
+    base03 = "664B46";
+    base04 = "726168";
+    base05 = "7E7789";
+    base06 = "8A8DAB";
+    base07 = "5B6DA7";
+    base08 = "AB2E30";
+    base09 = "AB4200";
+    base0A = "4487FF";
+    base0B = "31AB60";
+    base0C = "1FA5AB";
+    base0D = "2C56AB";
+    base0E = "AF8427";
+    base0F = "551718";
+    base10 = "3C2418";
+    base11 = "1E120C";
+    base12 = "FF3D48";
+    base13 = "FF5E1E";
+    base14 = "3BFF99";
+    base15 = "1EFAFF";
+    base16 = "4487FF";
+    base17 = "FFC21C";
+  };
+  system = "base24";
+  variant = "dark";
+}

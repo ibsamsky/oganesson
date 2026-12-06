@@ -1,5 +1,5 @@
 {
-  author = "Jamy Golden (http://github.com/JamyGolden), based on Dracula Theme (http://github.com/dracula)";
+  author = "FredHappyface (https://github.com/fredHappyface)";
   name = "Dracula";
   palette = {
     base00 = "282A36";
@@ -18,7 +18,15 @@
     base0D = "80BFFF";
     base0E = "FF79C6";
     base0F = "BD93F9";
+    base10 = "1E2029";
+    base11 = "16171D";
+    base12 = "F28C8C";
+    base13 = "EEF5A3";
+    base14 = "A3F5B8";
+    base15 = "BAEDF7";
+    base16 = "A3CCF5";
+    base17 = "F5A3D2";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

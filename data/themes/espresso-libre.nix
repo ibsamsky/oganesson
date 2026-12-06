@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Espresso Libre";
+  palette = {
+    base00 = "2A211C";
+    base01 = "000000";
+    base02 = "545753";
+    base03 = "737772";
+    base04 = "939791";
+    base05 = "B3B7B0";
+    base06 = "D3D7CF";
+    base07 = "EDEDEC";
+    base08 = "CC0000";
+    base09 = "EFE43A";
+    base0A = "43A8ED";
+    base0B = "1A921C";
+    base0C = "05989A";
+    base0D = "0066FF";
+    base0E = "C5656B";
+    base0F = "660000";
+    base10 = "383A37";
+    base11 = "1C1D1B";
+    base12 = "EF2828";
+    base13 = "FFFA5C";
+    base14 = "9AFF87";
+    base15 = "34E2E2";
+    base16 = "43A8ED";
+    base17 = "FF8089";
+  };
+  system = "base24";
+  variant = "dark";
+}

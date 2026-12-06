@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Pnevma";
+  palette = {
+    base00 = "1C1C1C";
+    base01 = "2F2E2D";
+    base02 = "4A4845";
+    base03 = "6B6A67";
+    base04 = "8D8C8A";
+    base05 = "AEAEAD";
+    base06 = "D0D0D0";
+    base07 = "EFEFEF";
+    base08 = "A36666";
+    base09 = "D7AF87";
+    base0A = "A1BDCE";
+    base0B = "90A57D";
+    base0C = "8ADBB4";
+    base0D = "7FA5BD";
+    base0E = "C79EC4";
+    base0F = "513333";
+    base10 = "31302E";
+    base11 = "181817";
+    base12 = "D78787";
+    base13 = "E4C9AF";
+    base14 = "AFBEA2";
+    base15 = "B1E7DD";
+    base16 = "A1BDCE";
+    base17 = "D7BEDA";
+  };
+  system = "base24";
+  variant = "dark";
+}

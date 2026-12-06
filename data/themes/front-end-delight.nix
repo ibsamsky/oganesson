@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Front End Delight";
+  palette = {
+    base00 = "1B1B1D";
+    base01 = "242426";
+    base02 = "5EAC6C";
+    base03 = "71AC7C";
+    base04 = "85AC8C";
+    base05 = "98AC9C";
+    base06 = "ACACAC";
+    base07 = "8B735A";
+    base08 = "F8501A";
+    base09 = "F9761D";
+    base0A = "3393C9";
+    base0B = "565746";
+    base0C = "3BA0A5";
+    base0D = "2C70B7";
+    base0E = "F02D4E";
+    base0F = "7C280D";
+    base10 = "3E7248";
+    base11 = "1F3924";
+    base12 = "F64319";
+    base13 = "FCC224";
+    base14 = "74EB4C";
+    base15 = "4EBCE5";
+    base16 = "3393C9";
+    base17 = "E75E4E";
+  };
+  system = "base24";
+  variant = "dark";
+}

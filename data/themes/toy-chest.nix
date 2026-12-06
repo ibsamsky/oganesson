@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Toy Chest";
+  palette = {
+    base00 = "23364A";
+    base01 = "2C3F57";
+    base02 = "326889";
+    base03 = "2F8288";
+    base04 = "2B9C86";
+    base05 = "27B684";
+    base06 = "23D082";
+    base07 = "D4D4D4";
+    base08 = "BE2D26";
+    base09 = "DA8E26";
+    base0A = "33A5D9";
+    base0B = "199171";
+    base0C = "35A08F";
+    base0D = "325D96";
+    base0E = "8A5DDB";
+    base0F = "5F1613";
+    base10 = "21455B";
+    base11 = "10222D";
+    base12 = "DD5943";
+    base13 = "E7D74B";
+    base14 = "30CF7B";
+    base15 = "41C3AD";
+    base16 = "33A5D9";
+    base17 = "AD6BDC";
+  };
+  system = "base24";
+  variant = "dark";
+}

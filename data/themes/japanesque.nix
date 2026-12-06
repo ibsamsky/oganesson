@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Japanesque";
+  palette = {
+    base00 = "1D1D1D";
+    base01 = "343835";
+    base02 = "585A58";
+    base03 = "80827F";
+    base04 = "A8AAA7";
+    base05 = "D0D2CE";
+    base06 = "F9FAF6";
+    base07 = "B1B5AE";
+    base08 = "CE3E60";
+    base09 = "E8B32A";
+    base0A = "135879";
+    base0B = "7BB75B";
+    base0C = "389AAC";
+    base0D = "4C99D3";
+    base0E = "A57FC4";
+    base0F = "671F30";
+    base10 = "3A3C3A";
+    base11 = "1D1E1D";
+    base12 = "D18EA6";
+    base13 = "77592E";
+    base14 = "767E2B";
+    base15 = "76BBCA";
+    base16 = "135879";
+    base17 = "5F4190";
+  };
+  system = "base24";
+  variant = "dark";
+}

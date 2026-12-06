@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Purplepeter";
+  palette = {
+    base00 = "2A1A4A";
+    base01 = "0A041F";
+    base02 = "100B22";
+    base03 = "4B3639";
+    base04 = "876251";
+    base05 = "C38E69";
+    base06 = "FFBA81";
+    base07 = "B9AED3";
+    base08 = "FF786C";
+    base09 = "EFDEAB";
+    base0A = "79DAED";
+    base0B = "98B481";
+    base0C = "B98CFF";
+    base0D = "66D9EF";
+    base0E = "E68ECD";
+    base0F = "7F3C36";
+    base10 = "0A0716";
+    base11 = "05030B";
+    base12 = "F89F92";
+    base13 = "F1E9BF";
+    base14 = "B4BD8E";
+    base15 = "A0A0D6";
+    base16 = "79DAED";
+    base17 = "B991D4";
+  };
+  system = "base24";
+  variant = "dark";
+}

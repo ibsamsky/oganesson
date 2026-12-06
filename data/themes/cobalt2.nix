@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Cobalt2";
+  palette = {
+    base00 = "122637";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "6E6E6E";
+    base04 = "888888";
+    base05 = "A1A1A1";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "FF0000";
+    base09 = "FEE409";
+    base0A = "5555FF";
+    base0B = "37DD21";
+    base0C = "00BBBB";
+    base0D = "1460D2";
+    base0E = "FF005D";
+    base0F = "7F0000";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "F40D17";
+    base13 = "ECC809";
+    base14 = "3BCF1D";
+    base15 = "6AE3F9";
+    base16 = "5555FF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

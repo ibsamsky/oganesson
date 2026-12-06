@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Blazer";
+  palette = {
+    base00 = "0D1926";
+    base01 = "000000";
+    base02 = "262626";
+    base03 = "525252";
+    base04 = "7F7F7F";
+    base05 = "ACACAC";
+    base06 = "D9D9D9";
+    base07 = "FFFFFF";
+    base08 = "B87A7A";
+    base09 = "B8B87A";
+    base0A = "BDBDDB";
+    base0B = "7AB87A";
+    base0C = "7AB8B8";
+    base0D = "7A7AB8";
+    base0E = "B87AB8";
+    base0F = "5C3D3D";
+    base10 = "191919";
+    base11 = "0C0C0C";
+    base12 = "DBBDBD";
+    base13 = "DBDBBD";
+    base14 = "BDDBBD";
+    base15 = "BDDBDB";
+    base16 = "BDBDDB";
+    base17 = "DBBDDB";
+  };
+  system = "base24";
+  variant = "dark";
+}

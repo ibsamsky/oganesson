@@ -18,7 +18,15 @@
     base0D = "8BA4B0";
     base0E = "A292A3";
     base0F = "B98D7B";
+    base10 = "12120F";
+    base11 = "0D0C0C";
+    base12 = "E46876";
+    base13 = "E6C384";
+    base14 = "87A987";
+    base15 = "7AA89F";
+    base16 = "7FB4CA";
+    base17 = "938AA9";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

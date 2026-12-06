@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Medallion";
+  palette = {
+    base00 = "1D1808";
+    base01 = "000000";
+    base02 = "5E5118";
+    base03 = "786D38";
+    base04 = "938958";
+    base05 = "AEA578";
+    base06 = "C9C199";
+    base07 = "FED597";
+    base08 = "B54C00";
+    base09 = "D2BD25";
+    base0A = "ABB8FF";
+    base0B = "7C8A16";
+    base0C = "906B25";
+    base0D = "606BAF";
+    base0E = "8B5990";
+    base0F = "5A2600";
+    base10 = "3E3610";
+    base11 = "1F1B08";
+    base12 = "FF9148";
+    base13 = "FFE449";
+    base14 = "B1C93A";
+    base15 = "FFBB51";
+    base16 = "ABB8FF";
+    base17 = "FE9FFF";
+  };
+  system = "base24";
+  variant = "dark";
+}

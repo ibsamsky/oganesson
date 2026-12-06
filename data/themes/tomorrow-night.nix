@@ -1,5 +1,5 @@
 {
-  author = "Chris Kempson (http://chriskempson.com)";
+  author = "Cody Buell (https://github.com/codybuell)";
   name = "Tomorrow Night";
   palette = {
     base00 = "1D1F21";
@@ -18,7 +18,15 @@
     base0D = "81A2BE";
     base0E = "B294BB";
     base0F = "A3685A";
+    base10 = "080909";
+    base11 = "2D3135";
+    base12 = "E74C3C";
+    base13 = "F7DC6F";
+    base14 = "B8D4B3";
+    base15 = "95D3CE";
+    base16 = "85C1E9";
+    base17 = "D7A3CA";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

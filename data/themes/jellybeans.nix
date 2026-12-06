@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Jellybeans";
+  palette = {
+    base00 = "121212";
+    base01 = "929292";
+    base02 = "BDBDBD";
+    base03 = "C5C5C5";
+    base04 = "CDCDCD";
+    base05 = "D5D5D5";
+    base06 = "DEDEDE";
+    base07 = "FFFFFF";
+    base08 = "E27373";
+    base09 = "FFBA7B";
+    base0A = "B1D8F6";
+    base0B = "93B979";
+    base0C = "00988E";
+    base0D = "97BEDC";
+    base0E = "E1C0FA";
+    base0F = "713939";
+    base10 = "7E7E7E";
+    base11 = "3F3F3F";
+    base12 = "FFA1A1";
+    base13 = "FFDCA0";
+    base14 = "BDDEAB";
+    base15 = "1AB2A8";
+    base16 = "B1D8F6";
+    base17 = "FBDAFF";
+  };
+  system = "base24";
+  variant = "dark";
+}

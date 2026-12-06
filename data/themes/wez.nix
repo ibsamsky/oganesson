@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Wez";
+  palette = {
+    base00 = "000000";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "727272";
+    base04 = "909090";
+    base05 = "AEAEAE";
+    base06 = "CCCCCC";
+    base07 = "FFFFFF";
+    base08 = "CC5555";
+    base09 = "CDCD55";
+    base0A = "5555FF";
+    base0B = "55CC55";
+    base0C = "7ACACA";
+    base0D = "5455CB";
+    base0E = "CC55CC";
+    base0F = "662A2A";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF5555";
+    base13 = "FFFF55";
+    base14 = "55FF55";
+    base15 = "55FFFF";
+    base16 = "5555FF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

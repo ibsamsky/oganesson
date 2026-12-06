@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Seafoam Pastel";
+  palette = {
+    base00 = "243434";
+    base01 = "757575";
+    base02 = "8A8A8A";
+    base03 = "9F9F9F";
+    base04 = "B5B5B5";
+    base05 = "CACACA";
+    base06 = "E0E0E0";
+    base07 = "E0E0E0";
+    base08 = "825D4D";
+    base09 = "ADA16D";
+    base0A = "79C3CF";
+    base0B = "718C61";
+    base0C = "719393";
+    base0D = "4D7B82";
+    base0E = "8A7167";
+    base0F = "412E26";
+    base10 = "5C5C5C";
+    base11 = "2E2E2E";
+    base12 = "CF9379";
+    base13 = "FAE79D";
+    base14 = "98D9AA";
+    base15 = "ADE0E0";
+    base16 = "79C3CF";
+    base17 = "D6B2A1";
+  };
+  system = "base24";
+  variant = "dark";
+}

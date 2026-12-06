@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Royal";
+  palette = {
+    base00 = "100814";
+    base01 = "241F2A";
+    base02 = "312D3C";
+    base03 = "393446";
+    base04 = "413B50";
+    base05 = "49425A";
+    base06 = "514965";
+    base07 = "9D8BBD";
+    base08 = "90274B";
+    base09 = "B49D27";
+    base0A = "8FB9F9";
+    base0B = "23801C";
+    base0C = "8AAABD";
+    base0D = "6480AF";
+    base0E = "664D96";
+    base0F = "481325";
+    base10 = "201E28";
+    base11 = "100F14";
+    base12 = "D4346C";
+    base13 = "FDE83A";
+    base14 = "2CD845";
+    base15 = "ABD3EB";
+    base16 = "8FB9F9";
+    base17 = "A479E2";
+  };
+  system = "base24";
+  variant = "dark";
+}

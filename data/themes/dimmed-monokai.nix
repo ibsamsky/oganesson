@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Dimmed Monokai";
+  palette = {
+    base00 = "1E1E1E";
+    base01 = "3A3C43";
+    base02 = "888987";
+    base03 = "949593";
+    base04 = "A0A2A0";
+    base05 = "ACAFAC";
+    base06 = "B8BCB9";
+    base07 = "FCFFB8";
+    base08 = "BE3E48";
+    base09 = "C4A535";
+    base0A = "176CE3";
+    base0B = "869A3A";
+    base0C = "568EA3";
+    base0D = "4E76A1";
+    base0E = "855B8D";
+    base0F = "5F1F24";
+    base10 = "5A5B5A";
+    base11 = "2D2D2D";
+    base12 = "FB001E";
+    base13 = "C37033";
+    base14 = "0E712E";
+    base15 = "2D6F6C";
+    base16 = "176CE3";
+    base17 = "FB0067";
+  };
+  system = "base24";
+  variant = "dark";
+}

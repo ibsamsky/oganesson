@@ -1,6 +1,6 @@
 {
   author = "Tinted Theming (https://github.com/tinted-theming), morhetz (https://github.com/morhetz/gruvbox)";
-  name = "Gruvbox dark";
+  name = "Gruvbox Dark";
   palette = {
     base00 = "282828";
     base01 = "3C3836";
@@ -18,7 +18,15 @@
     base0D = "458588";
     base0E = "B16286";
     base0F = "9D0006";
+    base10 = "2A2520";
+    base11 = "1D1D1D";
+    base12 = "FB4934";
+    base13 = "FABD2F";
+    base14 = "B8BB26";
+    base15 = "8EC07C";
+    base16 = "83A598";
+    base17 = "D3869B";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

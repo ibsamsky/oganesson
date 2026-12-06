@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Mathias";
+  palette = {
+    base00 = "000000";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "7C7C7C";
+    base04 = "A3A3A3";
+    base05 = "CACACA";
+    base06 = "F2F2F2";
+    base07 = "FFFFFF";
+    base08 = "E52222";
+    base09 = "FC951E";
+    base0A = "5555FF";
+    base0B = "A6E32D";
+    base0C = "67D9F0";
+    base0D = "C48DFF";
+    base0E = "FA2573";
+    base0F = "721111";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF5555";
+    base13 = "FFFF55";
+    base14 = "55FF55";
+    base15 = "55FFFF";
+    base16 = "5555FF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

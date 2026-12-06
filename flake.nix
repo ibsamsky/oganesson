@@ -62,7 +62,7 @@
       perSystem = { pkgs, ... }: {
         # TODO: move to GH workflow to run on a schedule (and be less stupid)
         apps.update-schemes.program = pkgs.writers.writeNuBin "update-schemes" (
-          pkgs.replaceVars ./scripts/update-schemes.nu { base16_schemes = "${pkgs.base16-schemes}"; }
+          pkgs.replaceVars ./scripts/update-schemes.nu { schemes_src = "${pkgs.base16-schemes.src}"; }
         );
       };
     };

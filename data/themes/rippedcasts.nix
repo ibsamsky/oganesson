@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Rippedcasts";
+  palette = {
+    base00 = "2B2B2B";
+    base01 = "000000";
+    base02 = "666666";
+    base03 = "7C7C7C";
+    base04 = "929292";
+    base05 = "A8A8A8";
+    base06 = "BFBFBF";
+    base07 = "E5E5E5";
+    base08 = "CDAF95";
+    base09 = "BFBB1F";
+    base0A = "86BDC9";
+    base0B = "A7FF60";
+    base0C = "59647E";
+    base0D = "75A5B0";
+    base0E = "FF73FD";
+    base0F = "66574A";
+    base10 = "444444";
+    base11 = "222222";
+    base12 = "EECBAD";
+    base13 = "E5E500";
+    base14 = "BCEE68";
+    base15 = "8C9BC3";
+    base16 = "86BDC9";
+    base17 = "E500E5";
+  };
+  system = "base24";
+  variant = "dark";
+}

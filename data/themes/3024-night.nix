@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "3024 Night";
+  palette = {
+    base00 = "090300";
+    base01 = "090300";
+    base02 = "5C5855";
+    base03 = "6E6A68";
+    base04 = "807D7B";
+    base05 = "928F8E";
+    base06 = "A5A2A2";
+    base07 = "F7F7F7";
+    base08 = "DB2D20";
+    base09 = "FDED02";
+    base0A = "807D7C";
+    base0B = "01A252";
+    base0C = "B5E4F4";
+    base0D = "01A0E4";
+    base0E = "A16A94";
+    base0F = "6D1610";
+    base10 = "3D3A38";
+    base11 = "1E1D1C";
+    base12 = "E8BBD0";
+    base13 = "4A4543";
+    base14 = "3A3432";
+    base15 = "CDAB53";
+    base16 = "807D7C";
+    base17 = "D6D5D4";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Red Alert";
+  palette = {
+    base00 = "762423";
+    base01 = "000000";
+    base02 = "262626";
+    base03 = "525252";
+    base04 = "7E7E7E";
+    base05 = "AAAAAA";
+    base06 = "D6D6D6";
+    base07 = "FFFFFF";
+    base08 = "D52E4D";
+    base09 = "BEB86B";
+    base0A = "65A9F0";
+    base0B = "71BE6B";
+    base0C = "6BBEB8";
+    base0D = "479BED";
+    base0E = "E878D6";
+    base0F = "6A1726";
+    base10 = "191919";
+    base11 = "0C0C0C";
+    base12 = "E02453";
+    base13 = "DFDDB7";
+    base14 = "AFF08B";
+    base15 = "B7DFDD";
+    base16 = "65A9F0";
+    base17 = "DDB7DF";
+  };
+  system = "base24";
+  variant = "dark";
+}

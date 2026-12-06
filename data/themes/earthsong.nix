@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Earthsong";
+  palette = {
+    base00 = "282420";
+    base01 = "111417";
+    base02 = "665E54";
+    base03 = "857769";
+    base04 = "A5917E";
+    base05 = "C5AB93";
+    base06 = "E5C5A9";
+    base07 = "F6F6EC";
+    base08 = "C84134";
+    base09 = "F4AE2E";
+    base0A = "5ED9FF";
+    base0B = "84C44B";
+    base0C = "4F9452";
+    base0D = "1397B9";
+    base0E = "D0623C";
+    base0F = "64201A";
+    base10 = "443E38";
+    base11 = "221F1C";
+    base12 = "FF6459";
+    base13 = "DFD561";
+    base14 = "97E035";
+    base15 = "83EF88";
+    base16 = "5ED9FF";
+    base17 = "FF9168";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Molokai";
+  palette = {
+    base00 = "121212";
+    base01 = "121212";
+    base02 = "555555";
+    base03 = "6E6E6E";
+    base04 = "888888";
+    base05 = "A1A1A1";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "FA2573";
+    base09 = "DFD460";
+    base0A = "00AFFF";
+    base0B = "97E123";
+    base0C = "42A7CF";
+    base0D = "0F7FCF";
+    base0E = "8700FF";
+    base0F = "7D1239";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "F5669C";
+    base13 = "FEF26C";
+    base14 = "B0E05E";
+    base15 = "50CDFE";
+    base16 = "00AFFF";
+    base17 = "AF87FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

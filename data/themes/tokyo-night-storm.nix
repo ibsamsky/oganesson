@@ -1,5 +1,5 @@
 {
-  author = "Michaël Ball";
+  author = "Michaël Ball, based on Tokyo Night by enkia (https://github.com/enkia/tokyo-night-vscode-theme)";
   name = "Tokyo Night Storm";
   palette = {
     base00 = "24283B";
@@ -18,7 +18,15 @@
     base0D = "2AC3DE";
     base0E = "BB9AF7";
     base0F = "F7768E";
+    base10 = "1F2335";
+    base11 = "1A1B26";
+    base12 = "FF7A93";
+    base13 = "FF9E64";
+    base14 = "73DACA";
+    base15 = "7DCFFF";
+    base16 = "89DDFF";
+    base17 = "BB9AF7";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

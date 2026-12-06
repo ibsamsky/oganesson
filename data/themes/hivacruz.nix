@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Hivacruz";
+  palette = {
+    base00 = "132537";
+    base01 = "202746";
+    base02 = "6B7394";
+    base03 = "767D9C";
+    base04 = "8188A4";
+    base05 = "8C92AC";
+    base06 = "979DB4";
+    base07 = "F5F7FF";
+    base08 = "C94922";
+    base09 = "C08B30";
+    base0A = "898EA4";
+    base0B = "AC9739";
+    base0C = "22A2C9";
+    base0D = "3D8FD1";
+    base0E = "6679CC";
+    base0F = "642411";
+    base10 = "474C62";
+    base11 = "232631";
+    base12 = "C76B29";
+    base13 = "5E6687";
+    base14 = "73AD43";
+    base15 = "9C637A";
+    base16 = "898EA4";
+    base17 = "DFE2F1";
+  };
+  system = "base24";
+  variant = "dark";
+}

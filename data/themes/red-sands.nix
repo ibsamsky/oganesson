@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Red Sands";
+  palette = {
+    base00 = "79241E";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "6E6E6E";
+    base04 = "888888";
+    base05 = "A1A1A1";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "FF3F00";
+    base09 = "E7B000";
+    base0A = "0071AE";
+    base0B = "00BB00";
+    base0C = "00BBBB";
+    base0D = "0071FF";
+    base0E = "BB00BB";
+    base0F = "7F1F00";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "BB0000";
+    base13 = "E7B000";
+    base14 = "00BB00";
+    base15 = "55FFFF";
+    base16 = "0071AE";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

@@ -1,24 +1,32 @@
 {
-  author = "Jan T. Sott";
+  author = "FredHappyface (https://github.com/fredHappyface)";
   name = "Hopscotch";
   palette = {
     base00 = "322931";
-    base01 = "433B42";
-    base02 = "5C545B";
-    base03 = "797379";
-    base04 = "989498";
-    base05 = "B9B5B8";
-    base06 = "D5D3D5";
+    base01 = "322931";
+    base02 = "797379";
+    base03 = "898388";
+    base04 = "999498";
+    base05 = "A9A4A8";
+    base06 = "B9B5B8";
     base07 = "FFFFFF";
     base08 = "DD464C";
-    base09 = "FD8B19";
-    base0A = "FDCC59";
+    base09 = "FDCC59";
+    base0A = "989498";
     base0B = "8FC13E";
     base0C = "149B93";
     base0D = "1290BF";
     base0E = "C85E7C";
-    base0F = "B33508";
+    base0F = "6E2326";
+    base10 = "504C50";
+    base11 = "282628";
+    base12 = "FD8B19";
+    base13 = "5C545B";
+    base14 = "433B42";
+    base15 = "B33508";
+    base16 = "989498";
+    base17 = "D5D3D5";
   };
-  system = "base16";
+  system = "base24";
   variant = "dark";
 }

@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Misterioso";
+  palette = {
+    base00 = "2D3743";
+    base01 = "000000";
+    base02 = "555555";
+    base03 = "787877";
+    base04 = "9B9B9A";
+    base05 = "BEBEBD";
+    base06 = "E1E1E0";
+    base07 = "FFFFFF";
+    base08 = "FF4242";
+    base09 = "FFAD29";
+    base0A = "23D7D7";
+    base0B = "74AF68";
+    base0C = "23D7D7";
+    base0D = "338F86";
+    base0E = "9413E5";
+    base0F = "7F2121";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF3242";
+    base13 = "FFB929";
+    base14 = "74CD68";
+    base15 = "00EDE1";
+    base16 = "23D7D7";
+    base17 = "FF37FF";
+  };
+  system = "base24";
+  variant = "dark";
+}

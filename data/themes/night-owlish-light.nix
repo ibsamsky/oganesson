@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Night Owlish Light";
+  palette = {
+    base00 = "FFFFFF";
+    base01 = "E5E6E6";
+    base02 = "CBCDCD";
+    base03 = "B1B4B4";
+    base04 = "717575";
+    base05 = "585B5B";
+    base06 = "3F4141";
+    base07 = "011627";
+    base08 = "D3423E";
+    base09 = "DAAA01";
+    base0A = "DAC801";
+    base0B = "2AA298";
+    base0C = "08916A";
+    base0D = "4876D6";
+    base0E = "403F53";
+    base0F = "69211F";
+    base10 = "515656";
+    base11 = "282B2B";
+    base12 = "F76E6E";
+    base13 = "DAC26B";
+    base14 = "49D0C5";
+    base15 = "00C990";
+    base16 = "5CA7E4";
+    base17 = "697098";
+  };
+  system = "base24";
+  variant = "light";
+}

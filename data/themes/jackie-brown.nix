@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Jackie Brown";
+  palette = {
+    base00 = "2C1C15";
+    base01 = "2C1D16";
+    base02 = "666666";
+    base03 = "7C7C7C";
+    base04 = "929292";
+    base05 = "A8A8A8";
+    base06 = "BFBFBF";
+    base07 = "E5E5E5";
+    base08 = "EF5734";
+    base09 = "BDBE00";
+    base0A = "0000FF";
+    base0B = "2BAF2B";
+    base0C = "00ACEE";
+    base0D = "246DB2";
+    base0E = "CF5EC0";
+    base0F = "772B1A";
+    base10 = "444444";
+    base11 = "222222";
+    base12 = "E50000";
+    base13 = "E5E500";
+    base14 = "86A83E";
+    base15 = "00E5E5";
+    base16 = "0000FF";
+    base17 = "E500E5";
+  };
+  system = "base24";
+  variant = "dark";
+}

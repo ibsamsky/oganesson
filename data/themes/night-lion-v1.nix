@@ -1,0 +1,32 @@
+{
+  author = "FredHappyface (https://github.com/fredHappyface)";
+  name = "Night Lion V1";
+  palette = {
+    base00 = "000000";
+    base01 = "4C4C4C";
+    base02 = "555555";
+    base03 = "6E6E6E";
+    base04 = "888888";
+    base05 = "A1A1A1";
+    base06 = "BBBBBB";
+    base07 = "FFFFFF";
+    base08 = "BB0000";
+    base09 = "F2F067";
+    base0A = "5555FF";
+    base0B = "5EDE8F";
+    base0C = "00D9DF";
+    base0D = "266AD7";
+    base0E = "BB00BB";
+    base0F = "5D0000";
+    base10 = "383838";
+    base11 = "1C1C1C";
+    base12 = "FF5555";
+    base13 = "FFFF55";
+    base14 = "55FF55";
+    base15 = "55FFFF";
+    base16 = "5555FF";
+    base17 = "FF55FF";
+  };
+  system = "base24";
+  variant = "dark";
+}
