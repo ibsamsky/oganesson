@@ -109,6 +109,9 @@
 
   services.openssh.enable = true;
 
+  # realtime scheduling for pipewire
+  security.rtkit.enable = true;
+
   services.pipewire = {
     enable = true;
     alsa.enable = true;

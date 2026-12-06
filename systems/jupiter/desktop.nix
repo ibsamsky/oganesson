@@ -15,8 +15,7 @@
     ];
   };
 
-  # desktops/compositors
-  services.desktopManager.gnome.enable = true;
+  # compositor
   programs.niri = {
     enable = true;
     useNautilus = false;
@@ -78,6 +77,7 @@
   };
 
   environment.systemPackages = with pkgs; [
+    adwaita-icon-theme # icons for GTK apps
     alacritty
     brightnessctl
     gammastep
