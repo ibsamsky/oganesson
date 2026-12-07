@@ -33,10 +33,10 @@ in
   networking.firewall.allowedTCPPorts = [ 6881 ];
   networking.firewall.allowedUDPPorts = [ 6881 ];
 
-  # WebUI password hash via agenix-rekey. This must stay out of serverConfig
+  # WebUI password hash via agenix. This must stay out of serverConfig
   # because serverConfig is rendered into a world-readable /nix/store file.
   age.secrets.qbittorrent-password = {
-    rekeyFile = ../secrets/qbittorrent-password.age;
+    file = ../secrets/qbittorrent-password.age;
     # service user must own the file to read it
     owner = config.services.qbittorrent.user;
   };
@@ -80,7 +80,7 @@ in
   };
 
   systemd.services.qbittorrent = {
-    # restart when the rekeyed secret changes
+    # restart when the secret changes
     restartTriggers = [ config.age.secrets.qbittorrent-password.file ];
 
     serviceConfig = {

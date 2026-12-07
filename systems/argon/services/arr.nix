@@ -45,12 +45,9 @@ in
   services.radarr.enable = true;
   services.sonarr.enable = true;
 
-  age.secrets.arr-restic-password = {
-    rekeyFile = ../secrets/arr-restic-password.age;
-    generator.script = "alnum";
-  };
+  age.secrets.arr-restic-password.file = ../secrets/arr-restic-password.age;
 
-  age.secrets.b2-restic-env.rekeyFile = ../../../secrets/b2-restic-env.age;
+  age.secrets.b2-restic-env.file = ../../../secrets/b2-restic-env.age;
 
   services.restic.backups.arr = {
     initialize = true;

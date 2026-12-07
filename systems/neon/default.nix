@@ -1,8 +1,12 @@
-{ pkgs, ... }:
+{ modulesPath, pkgs, ... }:
 
 {
   imports = [
+    (modulesPath + "/installer/scan/not-detected.nix")
+
     ../../modules/nixos/mixins/btrfs.nix
+
+    ./disko.nix
     ./hardware-configuration.nix
     ./minecraft.nix
     ./network.nix
@@ -14,18 +18,6 @@
   };
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
-
-  fileSystems = {
-    "/".options = [ "compress-force=zstd" ];
-    "/home".options = [ "compress-force=zstd" ];
-    "/nix".options = [
-      "compress-force=zstd:5"
-      "noatime"
-    ];
-  };
-
-  # save some space
-  fonts.fontconfig.enable = false;
 
   zramSwap.enable = true;
 

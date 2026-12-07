@@ -11,10 +11,6 @@
         nixpkgs.follows = "nixpkgs";
       };
     };
-    agenix-rekey = {
-      url = "github:oddlama/agenix-rekey";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     disko = {
       url = "github:nix-community/disko";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -50,7 +46,6 @@
       ];
 
       imports = [
-        inputs.agenix-rekey.flakeModule
         inputs.wrappers.flakeModules.default
 
         ./flake

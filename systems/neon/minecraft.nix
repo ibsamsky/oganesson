@@ -11,8 +11,8 @@
 
   programs.nix-ld.enable = true;
 
-  age.secrets.mcdl-restic-password.rekeyFile = ./secrets/mcdl-restic-password.age;
-  age.secrets.b2-restic-env.rekeyFile = ../../secrets/b2-restic-env.age;
+  age.secrets.mcdl-restic-password.file = ./secrets/mcdl-restic-password.age;
+  age.secrets.b2-restic-env.file = ../../secrets/b2-restic-env.age;
 
   services.restic.backups.mcdl = {
     initialize = true;

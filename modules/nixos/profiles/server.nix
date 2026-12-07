@@ -18,7 +18,9 @@
       };
 
       config = lib.mkIf cfg.enable {
+        # save some space
         documentation.enable = false;
+        fonts.fontconfig.enable = false;
 
         # only allow users in the wheel group to use sudo
         security.sudo.execWheelOnly = lib.mkDefault true;

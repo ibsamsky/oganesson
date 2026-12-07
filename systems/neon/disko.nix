@@ -1,7 +1,7 @@
 {
   disko.devices = {
     disk.sda = {
-      device = "/dev/sda";
+      device = "/dev/disk/by-id/scsi-360470253bc2b4f9986c4cf152e9c9544";
       content = {
         type = "gpt";
         partitions = {
@@ -25,17 +25,17 @@
               extraArgs = [ "-f" ];
 
               mountpoint = "/";
-              mountOptions = [ "compress=zstd" ];
+              mountOptions = [ "compress-force=zstd" ];
 
               subvolumes = {
                 home = {
                   mountpoint = "/home";
-                  mountOptions = [ "compress=zstd" ];
+                  mountOptions = [ "compress-force=zstd" ];
                 };
                 nix = {
                   mountpoint = "/nix";
                   mountOptions = [
-                    "compress=zstd:5"
+                    "compress-force=zstd:5"
                     "noatime"
                   ];
                 };
