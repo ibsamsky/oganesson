@@ -1,8 +1,16 @@
-{ modulesPath, pkgs, ... }:
+{
+  modulesPath,
+  inputs,
+  config,
+  pkgs,
+  ...
+}:
 
 {
   imports = [
     (modulesPath + "/installer/scan/not-detected.nix")
+
+    inputs.sbz.nixosModules.default
 
     ../../modules/nixos/mixins/btrfs.nix
 
@@ -36,6 +44,10 @@
 
   time.timeZone = "America/New_York";
 
+  age.secrets.nix-tokens.file = ./secrets/nix-tokens.age;
+
+  nix.extraOptions = "!include ${config.age.secrets.nix-tokens.path}";
+
   programs = {
     git = {
       enable = true;
@@ -52,6 +64,8 @@
       defaultEditor = true;
     };
   };
+
+  services.sbz.enable = true;
 
   users.users = {
     root.openssh.authorizedKeys.keys = [

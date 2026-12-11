@@ -27,6 +27,7 @@
         nixpkgs.follows = "nixpkgs";
       };
     };
+    sbz.url = "github:ibsamsky/sbz";
     treefmt-nix = {
       url = "github:numtide/treefmt-nix";
       inputs.nixpkgs.follows = "nixpkgs";

@@ -38,6 +38,8 @@ jobs:
           persist-credentials: false
 
       - uses: NixOS/nix-installer-action@525a109640dd0e2661aece85cabc342927c86c4e # v1.1.0
+        with:
+          github-token: ${{ secrets.NIX_GITHUB_TOKEN }}
 
       - name: Nix version
         run: nix --version
